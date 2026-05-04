@@ -1,0 +1,16 @@
+---
+title: Theming
+description: How weblock inherits your shadcn theme.
+---
+
+## Theming
+
+weblock uses the exact shadcn CSS variable token set. Blocks never hardcode colors; they use token-backed Tailwind classes such as `bg-background`, `text-muted-foreground`, and `border-border`.
+
+## Dark Mode
+
+Dark mode is handled by `next-themes`. Blocks are designed against both light and dark surfaces and inherit the active `.dark` class from your app.
+
+## RTL Support
+
+Block layouts use logical CSS utilities such as `ms-`, `me-`, `ps-`, `pe-`, `start-`, and `end-` so directional layouts can adapt to RTL languages.

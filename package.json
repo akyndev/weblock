@@ -1,0 +1,22 @@
+{
+  "name": "weblock",
+  "private": true,
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "build": "pnpm build:registry && turbo build",
+    "build:registry": "tsx scripts/build-registry.ts",
+    "dev": "turbo dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "turbo lint",
+    "lint:tailwind": "prettier --check .",
+    "start": "pnpm --filter www start"
+  },
+  "devDependencies": {
+    "prettier": "latest",
+    "prettier-plugin-tailwindcss": "latest",
+    "tsx": "latest",
+    "turbo": "latest",
+    "typescript": "^5"
+  }
+}

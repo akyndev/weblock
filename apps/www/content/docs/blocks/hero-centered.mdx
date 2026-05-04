@@ -1,0 +1,68 @@
+---
+title: Hero Centered
+description: A centered hero section with headline, subtext, and CTA buttons.
+---
+
+## Overview
+
+Hero Centered is a clean marketing hero for landing pages, product launches, and documentation homepages. Use it when you need a focused first impression with a strong headline and two clear calls to action.
+
+## Installation
+
+### Using the shadcn CLI
+
+<Steps>
+  <Step>Run the following command to add this block to your project:</Step>
+</Steps>
+
+```bash
+npx shadcn add https://weblock.dev/r/hero-centered
+```
+
+### Manual Installation
+
+<Steps>
+  <Step>
+    Copy the component source from the preview below into
+    `components/blocks/hero/hero-centered.tsx`.
+  </Step>
+  <Step>Make sure you have the required shadcn components installed:</Step>
+</Steps>
+
+```bash
+npx shadcn add button badge
+```
+
+## Usage
+
+```tsx
+import { HeroCentered } from "@/components/blocks/hero/hero-centered"
+
+export default function Page() {
+  return <HeroCentered />
+}
+```
+
+## Variants
+
+### Default
+
+<BlockPreview name="hero-centered" />
+
+### With Badge
+
+Use the `HeroCenteredWithBadge` export when the page needs a small announcement pill above the headline.
+
+### With Image
+
+Use the `HeroCenteredWithImage` export when you want a dashboard-style product mockup below the calls to action.
+
+## Props
+
+| Prop      | Type   | Default | Description                     |
+| --------- | ------ | ------- | ------------------------------- |
+| className | string | none    | Additional CSS classes to merge |
+
+## Customization
+
+Change the heading text, supporting copy, and button labels directly in the copied component. All colors use shadcn CSS variable tokens (`bg-background`, `text-foreground`, and related classes), so this block automatically adapts to any theme configured in the user's project.

@@ -1,0 +1,636 @@
+{
+  "name": "weblock",
+  "homepage": "https://weblock.dev",
+  "items": [
+    {
+      "name": "hero-centered",
+      "type": "registry:block",
+      "title": "Hero Centered",
+      "description": "A centered hero section with headline, subtext, and CTA buttons.",
+      "category": "hero",
+      "files": [
+        {
+          "path": "components/blocks/hero/hero-centered.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "hero-split",
+      "type": "registry:block",
+      "title": "Hero Split",
+      "description": "A split hero section with product copy, CTA buttons, and a dashboard preview.",
+      "category": "hero",
+      "files": [
+        {
+          "path": "components/blocks/hero/hero-split.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "hero-video",
+      "type": "registry:block",
+      "title": "Hero Video",
+      "description": "A centered hero section with CTA buttons and a video-style product preview.",
+      "category": "hero",
+      "files": [
+        {
+          "path": "components/blocks/hero/hero-video.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "magicui"
+      }
+    },
+    {
+      "name": "hero-fintech",
+      "type": "registry:block",
+      "title": "Hero Fintech",
+      "description": "A centered fintech hero with floating payment visuals and a strong call-to-action.",
+      "category": "hero",
+      "files": [
+        {
+          "path": "components/blocks/hero/hero-fintech.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "hero-serenity",
+      "type": "registry:block",
+      "title": "Hero Serenity",
+      "description": "A soft therapy hero with layered profile cards and booking actions.",
+      "category": "hero",
+      "files": [
+        {
+          "path": "components/blocks/hero/hero-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge", "avatar", "card"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "pricing-three-tier",
+      "type": "registry:block",
+      "title": "Pricing Three Tier",
+      "description": "A refined three-tier pricing section with a featured plan.",
+      "category": "pricing",
+      "files": [
+        {
+          "path": "components/blocks/pricing/pricing-three-tier.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "pricing-toggle",
+      "type": "registry:block",
+      "title": "Pricing Toggle",
+      "description": "A two-tier pricing section with a monthly and annual billing control.",
+      "category": "pricing",
+      "files": [
+        {
+          "path": "components/blocks/pricing/pricing-toggle.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "pricing-serenity",
+      "type": "registry:block",
+      "title": "Pricing Serenity",
+      "description": "A calm three-card pricing section for therapy services.",
+      "category": "pricing",
+      "files": [
+        {
+          "path": "components/blocks/pricing/pricing-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge", "card"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "testimonials-grid",
+      "type": "registry:block",
+      "title": "Testimonials Grid",
+      "description": "A balanced testimonial section with quote cards and avatar initials.",
+      "category": "testimonials",
+      "files": [
+        {
+          "path": "components/blocks/testimonials/testimonials-grid.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "testimonials-stack",
+      "type": "registry:block",
+      "title": "Testimonials Stack",
+      "description": "A stacked social proof section with overlapping quote cards.",
+      "category": "testimonials",
+      "files": [
+        {
+          "path": "components/blocks/testimonials/testimonials-stack.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "aceternity"
+      }
+    },
+    {
+      "name": "testimonials-serenity-notes",
+      "type": "registry:block",
+      "title": "Testimonials Serenity Notes",
+      "description": "A soft handwritten-note testimonial row for wellness landing pages.",
+      "category": "testimonials",
+      "files": [
+        {
+          "path": "components/blocks/testimonials/testimonials-serenity-notes.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["avatar", "card"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "feature-bento",
+      "type": "registry:block",
+      "title": "Feature Bento",
+      "description": "A bento-style feature grid for product and docs landing pages.",
+      "category": "features",
+      "files": [
+        {
+          "path": "components/blocks/features/feature-bento.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "magicui"
+      }
+    },
+    {
+      "name": "feature-alternating",
+      "type": "registry:block",
+      "title": "Feature Alternating",
+      "description": "An alternating feature section with icon panels and explanatory copy.",
+      "category": "features",
+      "files": [
+        {
+          "path": "components/blocks/features/feature-alternating.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "feature-serenity-cards",
+      "type": "registry:block",
+      "title": "Feature Serenity Cards",
+      "description": "A warm wellness feature grid with editorial cards and therapy highlights.",
+      "category": "features",
+      "files": [
+        {
+          "path": "components/blocks/features/feature-serenity-cards.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge", "card"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "services-serenity",
+      "type": "registry:block",
+      "title": "Services Serenity",
+      "description": "A calm service list for therapy and wellness landing pages.",
+      "category": "features",
+      "files": [
+        {
+          "path": "components/blocks/features/services-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "feature-serenity-best",
+      "type": "registry:block",
+      "title": "Feature Serenity Best",
+      "description": "A centered value proposition section with three soft benefit cards.",
+      "category": "features",
+      "files": [
+        {
+          "path": "components/blocks/features/feature-serenity-best.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge", "card"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "cta-newsletter",
+      "type": "registry:block",
+      "title": "CTA Newsletter",
+      "description": "A conversion-focused newsletter CTA with an email form and trust copy.",
+      "category": "cta",
+      "files": [
+        {
+          "path": "components/blocks/cta/cta-newsletter.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge", "input"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "cta-banner",
+      "type": "registry:block",
+      "title": "CTA Banner",
+      "description": "A full-width call-to-action banner with concise copy and actions.",
+      "category": "cta",
+      "files": [
+        {
+          "path": "components/blocks/cta/cta-banner.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "cta-serenity-split",
+      "type": "registry:block",
+      "title": "CTA Serenity Split",
+      "description": "A split wellness CTA with a therapy room visual and reassurance points.",
+      "category": "cta",
+      "files": [
+        {
+          "path": "components/blocks/cta/cta-serenity-split.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "cta-serenity-final",
+      "type": "registry:block",
+      "title": "CTA Serenity Final",
+      "description": "A textured final call-to-action for wellness landing pages.",
+      "category": "cta",
+      "files": [
+        {
+          "path": "components/blocks/cta/cta-serenity-final.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "navbar-minimal",
+      "type": "registry:block",
+      "title": "Navbar Minimal",
+      "description": "A minimal sticky navbar with centered links and a call-to-action button.",
+      "category": "nav",
+      "files": [
+        {
+          "path": "components/blocks/nav/navbar-minimal.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "navbar-fintech",
+      "type": "registry:block",
+      "title": "Navbar Fintech",
+      "description": "A rounded fintech navbar with centered links and a pill call-to-action.",
+      "category": "nav",
+      "files": [
+        {
+          "path": "components/blocks/nav/navbar-fintech.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "navbar-serenity",
+      "type": "registry:block",
+      "title": "Navbar Serenity",
+      "description": "A calm wellness navbar with light links and a compact booking button.",
+      "category": "nav",
+      "files": [
+        {
+          "path": "components/blocks/nav/navbar-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "footer-multicol",
+      "type": "registry:block",
+      "title": "Footer Multi Column",
+      "description": "A multi-column footer with brand copy and grouped navigation links.",
+      "category": "nav",
+      "files": [
+        {
+          "path": "components/blocks/nav/footer-multicol.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "footer-serenity",
+      "type": "registry:block",
+      "title": "Footer Serenity",
+      "description": "A calm multi-column footer for therapy and wellness websites.",
+      "category": "nav",
+      "files": [
+        {
+          "path": "components/blocks/nav/footer-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "faq-two-column",
+      "type": "registry:block",
+      "title": "FAQ Two Column",
+      "description": "A clean two-column FAQ section for docs and marketing pages.",
+      "category": "faq",
+      "files": [
+        {
+          "path": "components/blocks/faq/faq-two-column.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "faq-accordion",
+      "type": "registry:block",
+      "title": "FAQ Accordion",
+      "description": "A compact accordion FAQ section using native disclosure elements.",
+      "category": "faq",
+      "files": [
+        {
+          "path": "components/blocks/faq/faq-accordion.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge", "accordion"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "faq-serenity",
+      "type": "registry:block",
+      "title": "FAQ Serenity",
+      "description": "A two-column wellness FAQ with calm accordion rows.",
+      "category": "faq",
+      "files": [
+        {
+          "path": "components/blocks/faq/faq-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["accordion"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "stats-metrics",
+      "type": "registry:block",
+      "title": "Stats Metrics",
+      "description": "A concise metrics section with icon-backed stat cards.",
+      "category": "stats",
+      "files": [
+        {
+          "path": "components/blocks/stats/stats-metrics.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "stats-counter",
+      "type": "registry:block",
+      "title": "Stats Counter",
+      "description": "A simple metrics section with large counters and supporting labels.",
+      "category": "stats",
+      "files": [
+        {
+          "path": "components/blocks/stats/stats-counter.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "logo-cloud-trusted",
+      "type": "registry:block",
+      "title": "Logo Cloud Trusted",
+      "description": "A subtle trusted-by logo strip for landing page social proof.",
+      "category": "stats",
+      "files": [
+        {
+          "path": "components/blocks/stats/logo-cloud-trusted.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "stats-serenity-services",
+      "type": "registry:block",
+      "title": "Stats Serenity Services",
+      "description": "A rounded services and metrics panel for therapy landing pages.",
+      "category": "stats",
+      "files": [
+        {
+          "path": "components/blocks/stats/stats-serenity-services.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "blog-featured",
+      "type": "registry:block",
+      "title": "Blog Featured",
+      "description": "A featured article section with supporting post links.",
+      "category": "blog",
+      "files": [
+        {
+          "path": "components/blocks/blog/blog-featured.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    },
+    {
+      "name": "blog-grid",
+      "type": "registry:block",
+      "title": "Blog Grid",
+      "description": "A three-card article grid for product blogs and resource libraries.",
+      "category": "blog",
+      "files": [
+        {
+          "path": "components/blocks/blog/blog-grid.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": ["button", "badge"],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "shadcn"
+      }
+    },
+    {
+      "name": "gallery-serenity",
+      "type": "registry:block",
+      "title": "Gallery Serenity",
+      "description": "A therapy studio gallery grid using theme-aware visual placeholders.",
+      "category": "blog",
+      "files": [
+        {
+          "path": "components/blocks/blog/gallery-serenity.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [],
+      "meta": {
+        "inspiration": "weblock"
+      }
+    }
+  ]
+}
